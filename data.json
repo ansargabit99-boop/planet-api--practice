@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Mercury",
+    "overview": "Mercury is the closest planet to the Sun and the smallest planet in the Solar System. It has a rocky surface and virtually no atmosphere.",
+    "structure": "Mercury has a large metallic core and a thin silicate mantle and crust. Its core is mostly iron with a small amount of sulfur.",
+    "geology": "Mercury's surface is covered with craters and smooth plains. The Caloris Basin is one of the largest impact basins in the Solar System.",
+    "rotation": 58.65,
+    "revolution": 87.97,
+    "radius": 2439.7,
+    "avgTemp": 167,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg"
+  },
+  {
+    "name": "Venus",
+    "overview": "Venus is the second planet from the Sun and similar in size to Earth. It has a thick, toxic atmosphere of carbon dioxide with clouds of sulfuric acid.",
+    "structure": "Venus has a metallic core, a rocky mantle, and a crust similar to Earth. It lacks a significant magnetic field.",
+    "geology": "The surface is dominated by volcanic plains and large shield volcanoes. There are few impact craters due to geological resurfacing.",
+    "rotation": -243,
+    "revolution": 224.7,
+    "radius": 6051.8,
+    "avgTemp": 464,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg"
+  },
+  {
+    "name": "Earth",
+    "overview": "Third planet from the Sun and the only known planet to harbor life. About 29.2% of Earth's surface is land with the remaining 70.8% covered with water.",
+    "structure": "Earth has a solid inner core, a liquid outer core, a viscous mantle, and a solid crust. The inner core is primarily iron and nickel.",
+    "geology": "Earth's surface is divided into tectonic plates that move, causing earthquakes and forming mountains and volcanoes. Water shapes much of the landscape.",
+    "rotation": 0.99,
+    "revolution": 365.26,
+    "radius": 6371,
+    "avgTemp": 16,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg"
+  },
+  {
+    "name": "Mars",
+    "overview": "Mars is the fourth planet from the Sun, known as the Red Planet due to its iron oxide-rich surface. It has the largest volcano and canyon in the Solar System.",
+    "structure": "Mars has a core, mantle, and crust. Its core may be partially liquid, made mostly of iron, nickel, and sulfur.",
+    "geology": "Mars has volcanoes, valleys, deserts, and polar ice caps. Evidence suggests water once flowed on its surface.",
+    "rotation": 1.03,
+    "revolution": 687,
+    "radius": 3389.5,
+    "avgTemp": -65,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg"
+  },
+  {
+    "name": "Jupiter",
+    "overview": "Jupiter is the fifth planet from the Sun and the largest in the Solar System. It is a gas giant with a massive magnetic field and dozens of moons.",
+    "structure": "Jupiter is mostly hydrogen and helium with a possible small rocky core. It has a thick layer of metallic hydrogen.",
+    "geology": "As a gas giant, Jupiter lacks a solid surface. Its visible atmosphere has bands of clouds, storms, and the Great Red Spot.",
+    "rotation": 0.41,
+    "revolution": 4331,
+    "radius": 69911,
+    "avgTemp": -108,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg"
+  },
+  {
+    "name": "Saturn",
+    "overview": "Saturn is the sixth planet from the Sun, known for its prominent ring system made of ice and rock particles.",
+    "structure": "Saturn is composed mainly of hydrogen and helium with a small core of rock and metal.",
+    "geology": "Saturn has no true solid surface. Its rings and clouds are the most distinctive features, with strong storms in its atmosphere.",
+    "rotation": 0.45,
+    "revolution": 10747,
+    "radius": 58232,
+    "avgTemp": -139,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg"
+  },
+  {
+    "name": "Uranus",
+    "overview": "Uranus is the seventh planet from the Sun. It is an ice giant with a blue-green color due to methane in its atmosphere and rotates on its side.",
+    "structure": "Uranus has a rocky core, icy mantle, and hydrogen-helium atmosphere. Its interior is composed of water, ammonia, and methane ices.",
+    "geology": "Uranus has a smooth atmosphere with faint clouds. Its rings are dark and narrow compared to Saturn's.",
+    "rotation": -0.72,
+    "revolution": 30589,
+    "radius": 25362,
+    "avgTemp": -197,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg"
+  },
+  {
+    "name": "Neptune",
+    "overview": "Neptune is the eighth planet from the Sun and the farthest known planet in the Solar System. It is a cold, windy ice giant.",
+    "structure": "Neptune has a rocky core, icy mantle, and hydrogen-helium atmosphere with traces of methane giving it a blue color.",
+    "geology": "Neptune has strong winds, storm systems, and faint rings. The planet shows dynamic atmospheric activity.",
+    "rotation": 0.67,
+    "revolution": 59800,
+    "radius": 24622,
+    "avgTemp": -201,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg"
+  }
+]

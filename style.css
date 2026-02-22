@@ -1,0 +1,87 @@
+body {
+    background-color: rgb(2, 2, 50);
+    color: white;
+}
+ul {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+    font-family: sans-serif;
+}
+header {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid white;
+    justify-content: space-between;
+}
+header p {
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.planet-img {
+    width: 400px;
+}
+.overview {
+    color: gray;
+    font-family: sans-serif;
+    width: 350px;
+}
+.button1 {
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    border: white 1px solid;
+}
+.info-cont {
+    display: flex;
+    flex-direction: column;
+}
+main {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10rem;
+}
+h1 {
+    font-size: 3pc;
+}
+.button1:hover {
+    background-color: blue;
+}
+.button2 {
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    border: white 1px solid;
+}
+.button2:hover {
+    background-color: blue;
+}
+.button3 {
+        display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    border: white 1px solid;
+}
+.button3:hover {
+    background-color: blue;
+}
+.planet-info {
+    display: flex;
+    gap: 1REM;
+    justify-content: center;
+    align-items: center;
+
+}
+.planet-info div {
+    border: 1px solid white;
+    padding: 1rem;
+    padding-inline: 3rem;
+}
+.days {
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: xx-large;
+}
